@@ -1,1 +1,1 @@
-# Holberton School higher level programming
+# Holberton School - Higher Level Programming
