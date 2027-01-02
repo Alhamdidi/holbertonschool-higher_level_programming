@@ -1,4 +1,4 @@
-#!/usr/bin/pyhton3
+#!/usr/bin/python
 def islower(c):
     if ord(c) < 123 and ord(c) >= 97:
         return True
